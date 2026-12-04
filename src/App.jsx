@@ -73,7 +73,7 @@ function App() {
       <div className="ambient ambient-one" />
       <div className="ambient ambient-two" />
       <header className="navbar">
-        <a className="brand" href="#home" onClick={closeMenu}><span className="brand-mark">D</span><span>devjyoti<span className="brand-dot">.</span></span></a>
+        <a className="brand" href="#home" onClick={closeMenu}><span className="brand-mark">D</span><span>debjyoti<span className="brand-dot">.</span></span></a>
         <button className="mobile-menu" aria-label="Toggle navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
         <nav className={menuOpen ? "nav-links open" : "nav-links"}>
           {nav.map(([label, href]) => <a key={label} href={href} onClick={closeMenu}>{label}</a>)}
@@ -86,7 +86,7 @@ function App() {
           <div className="hero-copy">
             <div className="availability"><span className="pulse-dot" /> SOFTWARE ENGINEER <span className="availability-divider">/</span> OPEN TO OPPORTUNITIES</div>
             <h1>Building digital<br /><span className="gradient-text">experiences</span> that<br />make an impact<span className="accent">.</span></h1>
-            <p className="hero-description">I'm <strong>Devjyoti Mukherjee</strong>, a Software Engineer focused on building responsive, reliable, and high-performance web applications with React and Node.js.</p>
+            <p className="hero-description">I'm <strong>Debjyoti Mukherjee</strong>, a Software Engineer focused on building responsive, reliable, and high-performance web applications with React and Node.js.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a>
               <a className="button button-ghost" href="mailto:devjyotidgr2023@gmail.com"><Mail size={17} /> Get in touch</a>
@@ -99,7 +99,7 @@ function App() {
               <div className="visual-card-top"><span className="window-dots"><i /><i /><i /></span><span className="file-label">developer.js</span><span className="code-status">●</span></div>
               <div className="code-content">
                 <div><span className="line-no">01</span><span className="code-purple">const</span> <span className="code-blue">developer</span> = {'{'}</div>
-                <div><span className="line-no">02</span><span className="indent code-pink">name</span>: <span className="code-green">"Devjyoti"</span>,</div>
+                <div><span className="line-no">02</span><span className="indent code-pink">name</span>: <span className="code-green">"Debjyoti"</span>,</div>
                 <div><span className="line-no">03</span><span className="indent code-pink">role</span>: <span className="code-green">"Software Engineer"</span>,</div>
                 <div><span className="line-no">04</span><span className="indent code-pink">stack</span>: [</div>
                 <div><span className="line-no">05</span><span className="indent2 code-green">"React", "Node.js"</span></div>
@@ -194,8 +194,8 @@ function App() {
       </main>
 
       <footer className="footer section-wrap">
-        <a className="brand" href="#home"><span className="brand-mark">D</span><span>devjyoti<span className="brand-dot">.</span></span></a>
-        <span>Designed & built by Devjyoti Mukherjee</span>
+        <a className="brand" href="#home"><span className="brand-mark">D</span><span>debjyoti<span className="brand-dot">.</span></span></a>
+        <span>Designed & built by Debjyoti Mukherjee</span>
         <span>© {new Date().getFullYear()} · All rights reserved</span>
       </footer>
     </div>
